@@ -1,7 +1,7 @@
 function varargout = demo_video(choice,fileName,limit)
 % Run LINT on one grayscale video and evaluate the recovery.
 if nargin < 1, choice = 'b'; end
-if nargin < 2, fileName = 'news_qcif.mat'; end
+if nargin < 2, fileName = 'hall_qcif.mat'; end
 root = fileparts(mfilename('fullpath'));
 oldPath = path;
 oldState = rng;

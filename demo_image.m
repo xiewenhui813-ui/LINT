@@ -1,7 +1,7 @@
 function varargout = demo_image(choice,fileName,limit)
 % Run LINT on one RGB image and evaluate the recovery.
 if nargin < 1, choice = 'b'; end
-if nargin < 2, fileName = 'W1.jpg'; end
+if nargin < 2, fileName = 'W2.jpg'; end
 root = fileparts(mfilename('fullpath'));
 oldPath = path;
 oldState = rng;

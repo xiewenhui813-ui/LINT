@@ -12,12 +12,10 @@ Open this package in MATLAB (tested with R2020b). Use one package at a time beca
 demo_image
 demo_video
 [X,scores,G,Omega] = demo_image('b','S1.bmp');
-[X,scores] = demo_video('c','news_qcif.mat');
+[X,scores] = demo_video('c','hall_qcif.mat');
 ```
 
-For the smaller dataset, use `demo_image('b','W2.jpg')` and `demo_video('b','hall_qcif.mat')`.
-
-The default image is `W1.jpg`. The default video is `news_qcif.mat` (40 grayscale frames, variable WW). For a short installation check, use `demo_video('b','news_qcif.mat',2)`. Omit the third argument for normal stopping. The optional output G is the masked input, and Omega is a logical array with true at observed entries. The two demos use separate parameter sets and one degradation setting each.
+The default image is `W2.jpg`. The default video is `hall_qcif.mat` (40 grayscale frames, variable WW). For a short installation check, use `demo_video('b','hall_qcif.mat',2)`. Omit the third argument for normal stopping. The optional output G is the masked input, and Omega is a logical array with true at observed entries. The two demos use separate parameter sets and one degradation setting each.
 
 The files in dataset come from the authors' experiment folders. The original benchmark owners retain their rights. The included data are for reproducing the experiments.
 
