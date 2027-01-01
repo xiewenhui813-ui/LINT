@@ -1,7 +1,6 @@
 # LINT | MATLAB
 
-Complete a third-order tensor with a Tucker model, regularization of the core and mode unfoldings, and two smoothness penalties. Both demos call LINT, the RGB and video implementation based on LUTF2.
-
+Complete a third-order tensor with a Tucker model, regularization of the core and mode unfoldings, and two smoothness penalties. Both demos call LINT, the implementation of this algorithm for images and videos.
 ## Run one experiment
 
 **No Tensor Toolbox installation is required for either demo.** The RGB demo uses base MATLAB and the supplied `lib/my_ttm.m`. The video demo also uses MATLAB Image Processing Toolbox for `fspecial` in the FSIM calculation. If Tensor Toolbox is already on the MATLAB path, LINT can use its `tensor` and `ttm` functions for the factor updates.
